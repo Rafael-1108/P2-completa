@@ -1,0 +1,31 @@
+{
+  "dependencies": {
+    "@prisma/client": "^6.19.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "prisma": "^6.19.0"
+  },
+  "name": "p2-completa",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "cls && nodemon server.js",
+    "studio": "npx prisma studio"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rafael-1108/P2-completa.git"
+  },
+  "keywords": [],
+  "author": "Rafael",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Rafael-1108/P2-completa/issues"
+  },
+  "homepage": "https://github.com/Rafael-1108/P2-completa#readme",
+  "description": ""
+}
